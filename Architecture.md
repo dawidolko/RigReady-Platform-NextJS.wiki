@@ -63,3 +63,5 @@ flowchart LR
 ## How a verdict is made
 
 `src/lib/hardware/match.ts` finds each named part in the Steam requirement text and places it on one relative scale shared with ZbudujKompa's performance scores. Older parts use editorial tiers from `src/lib/hardware/tiers.ts`. Scores within five per cent count as met; vague text falls back to a general class and the verdict is marked as partly checked.
+
+![A game page with its price box and requirement table](https://raw.githubusercontent.com/dawidolko/RigReady-Platform-NextJS/main/docs/readme/game-desktop-dark.webp)

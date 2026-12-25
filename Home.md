@@ -1,5 +1,7 @@
 # RigReady
 
+![RigReady: a picture of the project above a band with its logo, its name and rigready.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/RigReady-Platform-NextJS/images/banner.jpg)
+
 RigReady combines two questions a PC player asks before buying a game: is this a good price, and will it run on my computer. It tracks current deals and all-time lows across stores through CheapShark, reads each game's minimum and recommended requirements from the Steam store, and compares them with your build part by part. When a game will not run well, it suggests the cheapest single part to upgrade, taken from the [ZbudujKompa](https://zbudujkompa.dawidolko.pl) catalogue with its Polish price.
 
 There is no backend and no tracking. Scheduled jobs write JSON snapshots into `data/`, Next.js exports a static site, and the build check, wishlist and region choice run in the browser (`localStorage`).
@@ -17,6 +19,10 @@ There is no backend and no tracking. Scheduled jobs write JSON snapshots into `d
 - Build import from a link, for example `/en/my-rig/?cpu=ryzen-5-7600&gpu=rtx-5060&ram=32` (ZbudujKompa part ids)
 - Polish at `/`, English at `/en/`, with old Polish paths redirected
 - Light and dark themes, WCAG 2.2 AA checks with axe
+
+![The deal grid with verdict-lit cards, light theme](https://raw.githubusercontent.com/dawidolko/RigReady-Platform-NextJS/main/docs/readme/home-desktop-light.webp)
+
+![The build form with processor, graphics, memory and disk](https://raw.githubusercontent.com/dawidolko/RigReady-Platform-NextJS/main/docs/readme/rig-desktop-light.webp)
 
 ## Tech stack
 
